@@ -10,6 +10,7 @@ I've spent 25 years building businesses at the intersection of marketing, e-comm
 
 | Project | What it does | Stack |
 |---|---|---|
+| **Vocasnap** | Students scan their own vocabulary lists, then practise the words in quizzes and live conversations with Lumo, an AI tutor for English and French | Gemini, OpenAI Realtime, Next.js, Supabase |
 | **Children's storytelling app** | Built for my son: AI-written stories, illustrated and read aloud in mom's or dad's cloned voice, whenever he wants to hear them | Claude, ElevenLabs TTS + Voice Cloning, Imagen, Supabase |
 | **Conversational AI sales trainer** | Sales reps practice objection handling against a voice agent playing difficult customers, with feedback against the sales framework | ElevenLabs Conversational AI, Next.js |
 | **AI phone agent (SME client)** | Phone FAQ agent replacing an existing Vapi setup, managed as config-as-code | ElevenLabs Agents + CLI |
